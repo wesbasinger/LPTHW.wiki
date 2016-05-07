@@ -1,6 +1,6 @@
 # Welcome to the LPTHW wiki!
 
-Zed Shaw's Learning Python the Hard Way was the best resource I found on the internet in terms of learning the language of Python.  The Python class on Codecademy.com is very good as well, and I believe I concurrently did Google's Python Class as well.  LPTHW is great, because it forces good habits early, like using the command line.
+Zed Shaw's Learning Python the Hard Way was the best resource I found on the internet in terms of learning the language of Python.  The Python class on [Codecademy](http://codecademy.com) is very good as well, and I believe I concurrently did [Google's Python class](https://developers.google.com/edu/python/) as well.  LPTHW is great, because it forces good habits early, like using the command line and assumes no prior knowledge of programming experience.
 
 ## Getting Started
 - Install Git.  Here' a helpful link. [Installing Git for Different Operating Systems](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
