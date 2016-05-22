@@ -11,3 +11,6 @@ Click the link above to see instructions for following along.
 
 ## [Modifications](https://github.com/wesbasinger/LPTHW/wiki/modifications)
 To get the first release out, I deleted several units.  All of these were at the end and had the most advanced type material in them.
+
+### Help Wanted
+If you have any improvements or ideas, feel free to email me at wbasinger@villagetechschools.org or submit a pull request.  I would like to get as many people involved as possible.
